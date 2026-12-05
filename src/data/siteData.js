@@ -10,6 +10,9 @@ export const companyInfo = {
   tagline: 'Semiconductor Engineering | VLSI Solutions | Technology Innovation',
   established: '19 October 2023',
   email: 'keychip.technologys@keychip.in',
+  phone: '088853 07117',
+  address:
+    '#3-225 & 226, 3rd Floor, Cowork Valley, MMS Divya Diamonds Junction, Kavuri Hills Phase 2 Rd, Hyderabad, Telangana 500033',
   locations: ['Hyderabad', 'Bangalore', 'Noida'],
   linkedinUrl:
     'https://www.linkedin.com/in/keychip-solutions-2377b4382?utm_source=share_via&utm_content=profile&utm_medium=member_android',
@@ -289,6 +292,7 @@ export const footerColumns = [
   {
     title: 'Contact & Connect',
     links: [
+      { label: '088853 07117', to: '/contact' },
       { label: 'keychip.technologys@keychip.in', to: '/contact' },
       { label: 'Hyderabad | Bangalore | Noida', to: '/contact#locations' },
       { label: 'Connect on LinkedIn', to: '/contact' },

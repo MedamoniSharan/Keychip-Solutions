@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Linkedin, Globe, Mail, MapPin } from 'lucide-react';
+import { ArrowRight, Linkedin, Globe, Mail, MapPin, Phone } from 'lucide-react';
 import KeychipLogo from './KeychipLogo';
 import { footerColumns, companyInfo } from '../data/siteData';
 import './Footer.css';
@@ -82,6 +82,13 @@ export default function Footer() {
                   aria-label="Email Keychip Technologys"
                 >
                   <Mail size={18} />
+                </a>
+                <a
+                  href="tel:08885307117"
+                  className="footer-social__icon"
+                  aria-label="Call Keychip Technologys"
+                >
+                  <Phone size={18} />
                 </a>
                 <Link to="/contact#locations" className="footer-social__icon" aria-label="Locations">
                   <MapPin size={18} />

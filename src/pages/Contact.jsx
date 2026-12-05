@@ -78,14 +78,27 @@ export default function Contact() {
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }} id="locations">
               <div className="enterprise-card">
-                <div className="enterprise-card__tag">Direct Email</div>
-                <h3>{companyInfo.email}</h3>
+                <div className="enterprise-card__tag">Phone &amp; Direct Email</div>
+                <h3>
+                  <a href="tel:08885307117" style={{ color: 'var(--color-navy)' }}>
+                    {companyInfo.phone}
+                  </a>
+                </h3>
+                <p style={{ marginBottom: '0.5rem' }}>
+                  Email:{' '}
+                  <a href={`mailto:${companyInfo.email}`} style={{ color: 'var(--color-primary)', fontWeight: 600 }}>
+                    {companyInfo.email}
+                  </a>
+                </p>
                 <p>For project inquiries, VLSI consulting, and engineering resource engagements.</p>
               </div>
               <div className="enterprise-card">
-                <div className="enterprise-card__tag">Business Locations</div>
-                <h3>Hyderabad | Bangalore | Noida</h3>
-                <p>Delivering semiconductor engineering services and talent solutions across India&apos;s premier VLSI hubs.</p>
+                <div className="enterprise-card__tag">Registered Office — Hyderabad</div>
+                <h3>Kavuri Hills, Hyderabad</h3>
+                <p style={{ marginBottom: '0.75rem' }}>{companyInfo.address}</p>
+                <p style={{ fontSize: '0.9rem', fontWeight: 600, color: 'var(--color-primary)' }}>
+                  Business Locations: Hyderabad | Bangalore | Noida
+                </p>
               </div>
               <div className="enterprise-card">
                 <div className="enterprise-card__tag">LinkedIn</div>
