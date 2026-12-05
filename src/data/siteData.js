@@ -8,6 +8,7 @@ export const companyInfo = {
   name: 'Keychip Technologys',
   brandShort: 'Keychip Solutions',
   tagline: 'Semiconductor Engineering | VLSI Solutions | Technology Innovation',
+  established: '19 October 2023',
   email: 'keychip.technologys@keychip.in',
   locations: ['Hyderabad', 'Bangalore', 'Noida'],
   linkedinUrl:
@@ -114,10 +115,10 @@ export const heroData = {
 export const statsData = {
   lead: 'Keychip Technologys is a semiconductor engineering and technology services company focused on VLSI, ASIC and SoC development support. We help semiconductor and product-development organizations address engineering challenges through specialized services, skilled technical professionals, and practical technology solutions.',
   metrics: [
+    { value: 'Oct 2023', label: 'Established 19 October 2023' },
     { value: 'DV • PD • RTL', label: 'Core VLSI Business Areas' },
     { value: '7+', label: 'Protocols: PCIe, AXI, AHB, APB, Ethernet, UART, SPI' },
     { value: '3 Hubs', label: 'Hyderabad | Bangalore | Noida' },
-    { value: '100%', label: 'Quality-Focused Delivery' },
   ],
   ctaLabel: 'About our business',
   ctaTo: '/about',

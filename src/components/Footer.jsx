@@ -135,7 +135,7 @@ export default function Footer() {
           <div className="footer-bottom">
             <KeychipLogo variant="light" height={42} />
             <div>
-              &copy; {new Date().getFullYear()} Keychip Technologys (Keychip Solutions). All rights reserved.
+              Established {companyInfo.established} &bull; &copy; {new Date().getFullYear()} Keychip Technologys (Keychip Solutions). All rights reserved.
             </div>
           </div>
         </div>

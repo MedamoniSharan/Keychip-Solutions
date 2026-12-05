@@ -33,9 +33,9 @@ export default function About() {
   return (
     <main>
       <PageHero
-        eyebrow="About Our Business"
+        eyebrow="About Our Business • Established 19 October 2023"
         title="Keychip Technologys — Semiconductor Engineering & VLSI Solutions"
-        description="A semiconductor engineering and technology services company focused on VLSI, ASIC, and SoC development support."
+        description="Established on 19 October 2023, Keychip Technologys is a semiconductor engineering and technology services company focused on VLSI, ASIC, and SoC development support."
       />
 
       <section className="section section--white">
