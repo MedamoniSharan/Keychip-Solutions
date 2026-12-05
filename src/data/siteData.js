@@ -1,6 +1,6 @@
 import keychipHeroChipImg from '../assets/images/keychip-hero-chip.jpg';
 import keychipChipletImg from '../assets/images/keychip-chiplet.jpg';
-import keychipGlobalChipImg from '../assets/images/keychip-global-chip.jpg';
+import keychipVerificationAutomationImg from '../assets/images/keychip-verification-automation.jpg';
 import keychipIcTracesImg from '../assets/images/keychip-ic-traces.jpg';
 import keychip3dCoreImg from '../assets/images/keychip-3d-core.jpg';
 
@@ -157,7 +157,7 @@ export const solutionsStrip = [
     title: 'Verification Automation',
     summary:
       'Automated testbench-generation workflows, verification planning assistance, and test-scenario automation to boost productivity.',
-    image: keychipGlobalChipImg,
+    image: keychipVerificationAutomationImg,
     to: '/services#automation',
   },
 ];
