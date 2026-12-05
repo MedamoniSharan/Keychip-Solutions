@@ -1,0 +1,49 @@
+:root {
+  /* Keychip Solutions Brand Colour Tokens */
+  --color-primary: #1D66BA;
+  --color-primary-hover: #17549B;
+  --color-navy: #114A9B;
+  --color-navy-deep: #0B326B;
+  --color-navy-hero: #071D40;
+  --color-light-blue: #6DB5E8;
+  --color-pale-blue: #EAF3FC;
+  --color-pale-blue-alt: #F4F8FD;
+
+  /* Neutral & Text Tokens */
+  --color-white: #FFFFFF;
+  --color-dark-text: #111827;
+  --color-secondary-text: #64748B;
+  --color-border: #E2E8F0;
+  --color-border-subtle: rgba(17, 74, 155, 0.12);
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Type Scale */
+  --text-hero: clamp(2.25rem, 4vw, 3.5rem);
+  --text-h2: clamp(1.85rem, 3vw, 2.75rem);
+  --text-h3: clamp(1.25rem, 1.8vw, 1.5rem);
+  --text-lead: clamp(1.125rem, 1.5vw, 1.375rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  /* Layout & Spacing */
+  --container-max: 1320px;
+  --container-pad: clamp(1.25rem, 4vw, 3rem);
+  --header-height: 88px;
+  --section-pad-y: clamp(4rem, 7vw, 6.5rem);
+
+  /* Radii & Shadows */
+  --radius-card: 14px;
+  --radius-pill: 9999px;
+  --radius-sm: 8px;
+  --shadow-card: 0 4px 24px rgba(17, 74, 155, 0.06);
+  --shadow-card-hover: 0 14px 36px rgba(17, 74, 155, 0.14);
+  --shadow-header: 0 4px 20px rgba(17, 24, 39, 0.06);
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
