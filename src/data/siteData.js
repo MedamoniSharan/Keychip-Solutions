@@ -1,8 +1,8 @@
 import heroSiliconImg from '../assets/images/hero-silicon.jpg';
 import vlsiWaferImg from '../assets/images/vlsi-wafer.jpg';
 import embeddedLabImg from '../assets/images/embedded-lab.jpg';
-import vlsiEngineerImg from '../assets/images/vlsi-engineer.jpg';
-import engineeringCollabImg from '../assets/images/engineering-collab.jpg';
+import chipMacro1Img from '../assets/images/chip-macro-1.jpg';
+import chipMacro3Img from '../assets/images/chip-macro-3.jpg';
 
 export const companyInfo = {
   name: 'Keychip Technologys',
@@ -149,7 +149,8 @@ export const solutionsStrip = [
     title: 'RTL Design & Development',
     summary:
       'Verilog and SystemVerilog RTL development, IP integration, design optimization, functional debugging, and low-power design support.',
-    image: engineeringCollabImg,
+    image: chipMacro3Img,
+    brandedChip: 'center',
     to: '/services#rtl',
   },
   {
@@ -157,7 +158,8 @@ export const solutionsStrip = [
     title: 'Verification Automation',
     summary:
       'Automated testbench-generation workflows, verification planning assistance, and test-scenario automation to boost productivity.',
-    image: vlsiEngineerImg,
+    image: chipMacro1Img,
+    brandedChip: 'corner',
     to: '/services#automation',
   },
 ];
