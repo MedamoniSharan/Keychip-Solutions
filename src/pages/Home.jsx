@@ -92,25 +92,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 2. Intro Statement & Key Metrics */}
+      {/* 2. Intro Statement */}
       <motion.section className="section section--white" {...revealProps}>
         <div className="container">
-          <p className="intro-stats__lead">{statsData.lead}</p>
-          <div className="stats-grid">
-            {statsData.metrics.map((metric) => (
-              <div key={metric.label}>
-                <div className="stat-item__value">
-                  <AnimatedCounter
-                    from={metric.from}
-                    to={metric.to}
-                    prefix={metric.prefix}
-                    suffix={metric.suffix}
-                  />
-                </div>
-                <div className="stat-item__label">{metric.label}</div>
-              </div>
-            ))}
-          </div>
+          <p className="intro-stats__lead" style={{ marginBottom: '2rem' }}>{statsData.lead}</p>
           <Link to={statsData.ctaTo} className="btn-pill btn-pill--outline-navy">
             <span>{statsData.ctaLabel}</span>
             <ArrowRight size={16} />
@@ -353,6 +338,27 @@ export default function Home() {
                 </Link>
               ))}
             </div>
+          </div>
+        </div>
+      </motion.section>
+
+      {/* 8. Key Metrics Strip (Moved to Bottom) */}
+      <motion.section className="section section--white" {...revealProps}>
+        <div className="container">
+          <div className="stats-grid" style={{ paddingBottom: 0 }}>
+            {statsData.metrics.map((metric) => (
+              <div key={metric.label}>
+                <div className="stat-item__value">
+                  <AnimatedCounter
+                    from={metric.from}
+                    to={metric.to}
+                    prefix={metric.prefix}
+                    suffix={metric.suffix}
+                  />
+                </div>
+                <div className="stat-item__label">{metric.label}</div>
+              </div>
+            ))}
           </div>
         </div>
       </motion.section>
