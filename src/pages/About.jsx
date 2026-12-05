@@ -1,5 +1,6 @@
 import React from 'react';
 import PageHero from '../components/PageHero';
+import AnimatedCounter from '../components/AnimatedCounter';
 import { statsData } from '../data/siteData';
 import vlsiWaferImg from '../assets/images/vlsi-wafer.jpg';
 import './Pages.css';
@@ -106,7 +107,9 @@ export default function About() {
           <div className="stats-grid" style={{ paddingTop: '3.5rem', paddingBottom: 0 }}>
             {statsData.metrics.map((m) => (
               <div key={m.label}>
-                <div className="stat-item__value" style={{ fontSize: '2rem' }}>{m.value}</div>
+                <div className="stat-item__value" style={{ fontSize: '2.5rem' }}>
+                  <AnimatedCounter from={m.from} to={m.to} prefix={m.prefix} suffix={m.suffix} />
+                </div>
                 <div className="stat-item__label">{m.label}</div>
               </div>
             ))}

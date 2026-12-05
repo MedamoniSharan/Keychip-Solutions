@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react';
+import AnimatedCounter from '../components/AnimatedCounter';
 import {
   heroData,
   statsData,
@@ -94,7 +95,14 @@ export default function Home() {
           <div className="stats-grid">
             {statsData.metrics.map((metric) => (
               <div key={metric.label}>
-                <div className="stat-item__value">{metric.value}</div>
+                <div className="stat-item__value">
+                  <AnimatedCounter
+                    from={metric.from}
+                    to={metric.to}
+                    prefix={metric.prefix}
+                    suffix={metric.suffix}
+                  />
+                </div>
                 <div className="stat-item__label">{metric.label}</div>
               </div>
             ))}

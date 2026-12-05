@@ -118,10 +118,10 @@ export const heroData = {
 export const statsData = {
   lead: 'Keychip Technologys is a semiconductor engineering and technology services company focused on VLSI, ASIC and SoC development support. We help semiconductor and product-development organizations address engineering challenges through specialized services, skilled technical professionals, and practical technology solutions.',
   metrics: [
-    { value: 'Oct 2023', label: 'Established 19 October 2023' },
-    { value: 'DV • PD • RTL', label: 'Core VLSI Business Areas' },
-    { value: '7+', label: 'Protocols: PCIe, AXI, AHB, APB, Ethernet, UART, SPI' },
-    { value: '3 Hubs', label: 'Hyderabad | Bangalore | Noida' },
+    { from: 2000, to: 2023, prefix: 'Est. ', suffix: '', label: 'Established 19 October 2023' },
+    { from: 0, to: 5, prefix: '', suffix: ' Core', label: 'VLSI & Automation Services' },
+    { from: 0, to: 7, prefix: '', suffix: '+', label: 'Protocols: PCIe, AXI, AHB, APB, Ethernet, UART, SPI' },
+    { from: 0, to: 3, prefix: '', suffix: ' Hubs', label: 'Hyderabad | Bangalore | Noida' },
   ],
   ctaLabel: 'About our business',
   ctaTo: '/about',
