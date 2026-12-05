@@ -2,7 +2,7 @@ import React from 'react';
 import PageHero from '../components/PageHero';
 import AnimatedCounter from '../components/AnimatedCounter';
 import { statsData } from '../data/siteData';
-import vlsiWaferImg from '../assets/images/vlsi-wafer.jpg';
+import keychipChipletImg from '../assets/images/keychip-chiplet.jpg';
 import './Pages.css';
 
 const missionPoints = [
@@ -54,7 +54,7 @@ export default function About() {
               </p>
             </div>
             <div style={{ borderRadius: 'var(--radius-card)', overflow: 'hidden', boxShadow: 'var(--shadow-card)' }}>
-              <img src={vlsiWaferImg} alt="Keychip Technologys semiconductor wafer" style={{ width: '100%', height: 380, objectFit: 'cover' }} />
+              <img src={keychipChipletImg} alt="Keychip Solutions multi-chiplet silicon architecture" style={{ width: '100%', height: 380, objectFit: 'cover' }} />
             </div>
           </div>
         </div>

@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import AnimatedCounter from '../components/AnimatedCounter';
-import keychipLogoImg from '../assets/logos/keychip-logo.jpg';
 import {
   heroData,
   statsData,
@@ -46,9 +45,6 @@ export default function Home() {
                 alt="Keychip Solutions AI silicon microchip architecture"
                 className="hero-main-card__bg"
               />
-              <div className="hero-chip-die-logo" aria-hidden="true">
-                <img src={keychipLogoImg} alt="" />
-              </div>
               <div className="hero-main-card__scrim" />
               <div className="hero-main-card__content">
                 <h1 className="hero-main-card__title">{heroData.headline}</h1>
@@ -118,16 +114,6 @@ export default function Home() {
               <Link key={sol.id} to={sol.to} className="solution-card">
                 <div className="solution-card__media">
                   <img src={sol.image} alt={sol.title} loading="lazy" />
-                  {sol.brandedChip === 'center' && (
-                    <div className="solution-chip-die-logo--center" aria-hidden="true">
-                      <img src={keychipLogoImg} alt="" />
-                    </div>
-                  )}
-                  {sol.brandedChip === 'corner' && (
-                    <div className="solution-chip-die-logo--corner" aria-hidden="true">
-                      <img src={keychipLogoImg} alt="" />
-                    </div>
-                  )}
                 </div>
                 <div className="solution-card__body">
                   <div>

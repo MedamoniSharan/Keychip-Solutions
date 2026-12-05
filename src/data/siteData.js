@@ -1,8 +1,8 @@
-import heroSiliconImg from '../assets/images/hero-silicon.jpg';
-import vlsiWaferImg from '../assets/images/vlsi-wafer.jpg';
-import embeddedLabImg from '../assets/images/embedded-lab.jpg';
-import chipMacro1Img from '../assets/images/chip-macro-1.jpg';
-import chipMacro3Img from '../assets/images/chip-macro-3.jpg';
+import keychipHeroChipImg from '../assets/images/keychip-hero-chip.jpg';
+import keychipChipletImg from '../assets/images/keychip-chiplet.jpg';
+import keychipGlobalChipImg from '../assets/images/keychip-global-chip.jpg';
+import keychipIcTracesImg from '../assets/images/keychip-ic-traces.jpg';
+import keychip3dCoreImg from '../assets/images/keychip-3d-core.jpg';
 
 export const companyInfo = {
   name: 'Keychip Technologys',
@@ -94,7 +94,7 @@ export const heroData = {
     'Semiconductor engineering and VLSI solutions focused on Design Verification (DV), Physical Design (PD), RTL Design, and verification automation initiatives.',
   ctaLabel: 'Explore capabilities',
   ctaTo: '/services',
-  image: heroSiliconImg,
+  image: keychipHeroChipImg,
   sideCards: [
     {
       id: 'recognition',
@@ -133,7 +133,7 @@ export const solutionsStrip = [
     title: 'Design Verification (DV)',
     summary:
       'IP, subsystem & SoC verification using SystemVerilog, UVM, SVA assertions, functional coverage closure, and protocol verification.',
-    image: embeddedLabImg,
+    image: keychipChipletImg,
     to: '/services#dv',
   },
   {
@@ -141,7 +141,7 @@ export const solutionsStrip = [
     title: 'Physical Design (PD)',
     summary:
       'RTL-to-GDSII implementation support: floorplanning, power planning, placement, CTS, routing, STA timing, and sign-off.',
-    image: vlsiWaferImg,
+    image: keychip3dCoreImg,
     to: '/services#pd',
   },
   {
@@ -149,8 +149,7 @@ export const solutionsStrip = [
     title: 'RTL Design & Development',
     summary:
       'Verilog and SystemVerilog RTL development, IP integration, design optimization, functional debugging, and low-power design support.',
-    image: chipMacro3Img,
-    brandedChip: 'center',
+    image: keychipIcTracesImg,
     to: '/services#rtl',
   },
   {
@@ -158,8 +157,7 @@ export const solutionsStrip = [
     title: 'Verification Automation',
     summary:
       'Automated testbench-generation workflows, verification planning assistance, and test-scenario automation to boost productivity.',
-    image: chipMacro1Img,
-    brandedChip: 'corner',
+    image: keychipGlobalChipImg,
     to: '/services#automation',
   },
 ];
@@ -208,7 +206,7 @@ export const insightsData = {
     badge: 'Our Vision',
     title:
       'To become a trusted semiconductor engineering partner, recognized for reliable delivery, technical capability, and innovation in next-generation chip development.',
-    image: vlsiWaferImg,
+    image: keychip3dCoreImg,
     to: '/about#vision',
   },
   topRight: {
